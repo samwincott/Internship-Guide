@@ -118,6 +118,7 @@ Now put all that you've learned to practice! I've found the best sites for this 
 * [Interviewbit](https://www.interviewbit.com/ "Interviewbit")
 * [Project Euler](https://projecteuler.net/ "Project Euler")
 * [Firecode.io](https://www.firecode.io "Firecode")
+* [Game Based Assessment](https://gamebasedassessment.com/ "Game Based Assessment") - For the game-based assessments some employers send before an interview (HireVue, pymetrics, Arctic Shores and others). Each game is free to play once, with paid passes for unlimited replays.
 
 ***
 
